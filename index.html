@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fetch Users</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e3e6f1;
+            padding: 20px;
+            color: #333;
+            font-size: 14px; /* Smaller text */
+        }
+
+        h1 {
+            text-align: center;
+            color: #3a5ca8;
+            font-size: 1.5em;
+        }
+
+        .user {
+            background: #fff;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(58,92,168,0.08);
+            transition: box-shadow 0.3s, background 0.3s;
+            font-size: 13px; /* Smaller text */
+            border-left: 4px solid #3a5ca8;
+        }
+
+        .user:hover {
+            box-shadow: 0 4px 12px rgba(58,92,168,0.18);
+            background: #f0f4ff;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 5px;
+                font-size: 12px;
+            }
+            .user {
+                padding: 8px;
+                margin: 4px 0;
+                font-size: 12px;
+            }
+            h1 {
+                font-size: 1.1em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>User</h1>
+    <div id="userContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
